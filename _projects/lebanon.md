@@ -15,6 +15,6 @@ Evaluating the participatory pathway to institutional trust across 24 municipali
 </div>
 
 ### Key Mechanism & Design
-* **Intervention:** Randomly selected residents join municipal working groups alongside local officials to decide on local socioeconomic development projects[cite: 1].
-* **Behavioral & Attitudinal Metrics:** Measured through an attitudinal trust index, a dictator game allocating real funds to municipal budgets, and subsequent meeting attendance[cite: 1].
-* **Key Insight:** Explores whether participation generates trust through three DAG pathways: *understanding*, *connections*, and *inclusion*[cite: 1].
+* **Intervention:** Randomly selected residents join municipal working groups alongside local officials to decide on local socioeconomic development projects.
+* **Behavioral & Attitudinal Metrics:** Measured through an attitudinal trust index, a dictator game allocating real funds to municipal budgets, and subsequent meeting attendance.
+* **Key Insight:** Explores whether participation generates trust through three DAG pathways: *understanding*, *connections*, and *inclusion*.
