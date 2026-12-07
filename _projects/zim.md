@@ -1,6 +1,6 @@
 ---
 layout: page
-title: What Makes Residents Use Digital Feedback Channels?
+title: Why Do Residents Use Digital Feedback Channels?
 description: A survey experiment on who uses Zimbabwe's national citizen feedback platform, and who is left out.
 img: assets/img/poorservice.jpeg
 importance: 1
